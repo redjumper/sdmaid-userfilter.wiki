@@ -23,6 +23,7 @@ Linux 废件箱文件，如果手机经常连接到Linux系统，可以勾上。
 
 LOST.DIR，如果手机使用了外置存储（tf卡等），可以勾上。
 ![SystemCleaner_Generic](https://raw.githubusercontent.com/wiki/redjumper/sdmaid-userfilter/SystemCleaner_Generic.PNG)
+存储空间隔离用户，不用勾选/Download/leakcanary-\*和/sdcard/bugreports/\*
 ![SystemCleaner_Specific](https://raw.githubusercontent.com/wiki/redjumper/sdmaid-userfilter/SystemCleaner_Specific.PNG)
 ## 6. 应用清理
 最小缓存期限的设置是SD Maid的另一精华，建议设置最小缓存期限为0以外的值，在应用清理时，会保留置最小缓存期限内的文件。
@@ -30,7 +31,6 @@ LOST.DIR，如果手机使用了外置存储（tf卡等），可以勾上。
 ### 过滤筛选管理器
 回收站，只对一加手机有效，会删除图库的最近删除。
 ![AppCleaner_Generic](https://raw.githubusercontent.com/wiki/redjumper/sdmaid-userfilter/AppCleaner_Generic.PNG)
-存储空间隔离用户，不用勾选/Download/leakcanary-*和/sdcard/bugreports/*
 ![AppCleaner_Specific](https://raw.githubusercontent.com/wiki/redjumper/sdmaid-userfilter/AppCleaner_Specific.PNG)
 ## 7. 重复文件
 ![Duplicates](https://raw.githubusercontent.com/wiki/redjumper/sdmaid-userfilter/Duplicates.PNG)
